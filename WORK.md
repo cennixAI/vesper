@@ -1,5 +1,9 @@
 # Vesper
 
+## 2026-12-19 · Claude · GitHub
+
+Put the source on GitHub as a private repo: https://github.com/cennixAI/vesper (branch `main`). Added `README.md` and a `.gitignore` that keeps built apps, icons and the rendered `.mov` files out; the movies stay in `~/Pictures/Wallpapers/`. No code changes.
+
 ## 2026-12-16 · Codex · Northern Skies concepts
 
 Created six 1672 × 941 PNG stills for Glacier, Lunar, Solstice, Abyss, Eclipse and Andromeda. Opened `~/Pictures/Wallpapers/Vesper Concepts/Northern Skies/Gallery.html` and checked the previews, arrow keys, fit and fill controls, and Escape at 1512 × 982, 1440 × 810 and 1920 × 1080. Image prompts are in `Prompts.md` beside the gallery. No change to Vesper 1.14, playback or the selected scene.
