@@ -1,0 +1,13 @@
+Vesper · Orbit
+Earth imagery courtesy of NASA Earth Observatory.
+
+The surface uses the July 2004 Blue Marble Next Generation topography map by Reto Stöckli, NASA Earth Observatory. It is rendered here in shades of midnight blue.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+
+City lights use the 2016 Black Marble grayscale night-light composite from Suomi NPP / VIIRS. Credit to NASA Earth Observatory and NASA Goddard Space Flight Center, Joshua Stevens and Miguel Román.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+Clouds use the 2002 Blue Marble cloud mosaic by Reto Stöckli with enhancements by Robert Simmon, NASA Goddard Space Flight Center.
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+
+Vesper uses a virtual camera, a separate cloud shell, and artistic blue atmospheric lighting. One orbit lasts 20 minutes of playback. The satellite images are historical composites. The stars, sun glint and timing are simulated.
