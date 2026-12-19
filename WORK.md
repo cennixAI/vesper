@@ -2,7 +2,7 @@
 
 ## 2026-12-19 · Claude · GitHub
 
-Put the source on GitHub as a private repo: https://github.com/cennixAI/vesper (branch `main`). Added `README.md` and a `.gitignore` that keeps built apps, icons and the rendered `.mov` files out; the movies stay in `~/Pictures/Wallpapers/`. No code changes.
+Put the source on GitHub: https://github.com/cennixAI/vesper (branch `main`). Made public the same day at Anderson’s request. Added `README.md` and a `.gitignore` that keeps built apps, icons and the rendered `.mov` files out; the movies stay in `~/Pictures/Wallpapers/`. No code changes.
 
 ## 2026-12-16 · Codex · Northern Skies concepts
 
